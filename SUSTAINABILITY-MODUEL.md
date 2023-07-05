@@ -1,0 +1,83 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/harsh/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/harsh/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{text-align:center;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+  |   |   |   |   |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  | CONSUMABLES |  SPECIFICATION AS PER BOM |  | |  |   |  QTY | | TOTAL  | |  UNIT EMBODIED ENERGY |  TOTAL EMBODIED ENRGY
+SLNO | lenghth(m) | width (m) | thicknes(m) | volume (m3) | weight (kg ) |   |    | volume (m3) | weight (kg) | MJ/m3 | MJ/Kg | MJ
+1 | ACRYLIC SHEET | 0.15 | 0.016 | 0.004 | 9.6*10^-6 | 0.01152 | 2 |   | 0.023 |   | 117 | 2.695
+  |   | 0.05 | 0.016 | 0.004 | 3.2*10^-6 | 0.00384 | 4 |   | 0.01536 |   | 117 | 1.797
+  |   | 0.03 | 0.016 | 0.004 | 1.92*10^-6 | 0.0023 | 1 |   | 0.0023 |   | 117 | 0.2695
+2 | FOAM SHEET | 0.61 | 0.061 | 0.008 | 0.00297 | 0.184 | 1 |   | 0.184 |   | 85 | 15.64
+  |   | 0.61 | 0.305 | 0.003 | 0.00055 | 0.034 | 1 |   | 0.034 |   | 85 | 2.9414
+  |   | 0.305 | 0.305 | 0.01 | 0.00093 | 0.0576 | 1 |   | 0.0576 |   | 85 | 4.9024
+3 | L CLMAP |   |   |   |   | 0.007 | 10 |   | 0.07 |   | 32 | 2.24
+4 | SCREW | 0.025 | 0.004 |   |   | 0.005 | 20 |   | 0.01 |   | 32 | 0.32
+  |   | 0.015 | 0.004 |   |   | 0.001 | 4 |   | 0.004 |   | 32 | 0.128
+5 | 1/2 INCH HINGE |   |   |   |   | 0.01 | 2 |   | 0.02 |   | 32 | 0.64
+RECYCLED   MATERIAL
+6 | L CLMAP |   |   |   |   | 0.007 | 10 |   | 0.07 |   | 8.9 | 0.623
+7 | SCREW | 0.025 | 0.004 |   |   | 0.005 | 20 |   | 0.01 |   | 8.9 | 0.089
+  |   | 0.015 | 0.004 |   |   | 0.001 | 4 |   | 0.004 |   | 8.9 | 0.0356
+8 | 1/2 INCH HINGE |   |   |   |   | 0.01 | 2 |   | 0.02 |   | 8.9 | 0.178
+
+
+
+</body>
+
+</html>
