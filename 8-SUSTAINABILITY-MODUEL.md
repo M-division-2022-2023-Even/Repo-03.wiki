@@ -58,15 +58,15 @@ td
 
   |   |   |   |   |   |   |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-  | CONSUMABLES |  SPECIFICATION AS PER BOM |  | |  |   |  QTY | | TOTAL  | |  UNIT EMBODIED ENERGY |  TOTAL EMBODIED ENRGY|
-SLNO | lenghth(m) | width (m) | thicknes(m) | volume (m3) | weight (kg ) |   |    | volume (m3) | weight (kg) | MJ/m3 | MJ/Kg | MJ|
+  | |CONSUMABLES |  SPECIFICATION AS PER BOM |  | |  |    QTY | | TOTAL  | |  UNIT EMBODIED ENERGY |  TOTAL EMBODIED ENRGY|
+SLNO | | lenghth(m) | width (m) | thicknes(m) | volume (m3) | weight (kg ) |   |    | volume (m3) | weight (kg) | MJ/m3 | MJ/Kg | MJ|
 1 | ACRYLIC SHEET | 0.15 | 0.016 | 0.004 | 9.6*10^-6 | 0.01152 | 2 |   | 0.023 |   | 117 | 2.695|
   |   | 0.05 | 0.016 | 0.004 | 3.2*10^-6 | 0.00384 | 4 |   | 0.01536 |   | 117 | 1.797|
   |   | 0.03 | 0.016 | 0.004 | 1.92*10^-6 | 0.0023 | 1 |   | 0.0023 |   | 117 | 0.2695|
 2 | FOAM SHEET | 0.61 | 0.061 | 0.008 | 0.00297 | 0.184 | 1 |   | 0.184 |   | 85 | 15.64|
   |   | 0.61 | 0.305 | 0.003 | 0.00055 | 0.034 | 1 |   | 0.034 |   | 85 | 2.9414|
   |   | 0.305 | 0.305 | 0.01 | 0.00093 | 0.0576 | 1 |   | 0.0576 |   | 85 | 4.9024|
-3 | L CLMAP |   |   |   |   | 0.007 | 10 |   | 0.07 |   | 32 | 2.24|
+3 | L CLMAP | -  | -  |  - |  - | 0.007 | 10 |   | 0.07 |   | 32 | 2.24|
 4 | SCREW | 0.025 | 0.004 |   |   | 0.005 | 20 |   | 0.01 |   | 32 | 0.32|
   |   | 0.015 | 0.004 |   |   | 0.001 | 4 |   | 0.004 |   | 32 | 0.128|
 5 | 1/2 INCH HINGE |   |   |   |   | 0.01 | 2 |   | 0.02 |   | 32 | 0.64|
