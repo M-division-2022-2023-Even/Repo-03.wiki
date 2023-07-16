@@ -59,7 +59,7 @@ td
   |   |   |   |   |   |   |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
   | |CONSUMABLES |  SPECIFICATION AS PER BOM |  | |  |    QTY | | TOTAL  | |  UNIT EMBODIED ENERGY |  TOTAL EMBODIED ENRGY|
-SLNO | | lenghth(m) | width (m) | thicknes(m) | volume (m3) | weight (kg ) |   |    | volume (m3) | weight (kg) | MJ/m3 | MJ/Kg | MJ|
+SLNO | | lenghth(m) | width (m) | thicknes(m) | volume (m3) | weight (kg ) |     | volume (m3) | weight (kg) | MJ/m3 | MJ/Kg | MJ|
 1 | ACRYLIC SHEET | 0.15 | 0.016 | 0.004 | 9.6*10^-6 | 0.01152 | 2 |   | 0.023 |   | 117 | 2.695|
   |   | 0.05 | 0.016 | 0.004 | 3.2*10^-6 | 0.00384 | 4 |   | 0.01536 |   | 117 | 1.797|
   |   | 0.03 | 0.016 | 0.004 | 1.92*10^-6 | 0.0023 | 1 |   | 0.0023 |   | 117 | 0.2695|
@@ -70,11 +70,12 @@ SLNO | | lenghth(m) | width (m) | thicknes(m) | volume (m3) | weight (kg ) |   |
 4 | SCREW | 0.025 | 0.004 |   |   | 0.005 | 20 |   | 0.01 |   | 32 | 0.32|
   |   | 0.015 | 0.004 |   |   | 0.001 | 4 |   | 0.004 |   | 32 | 0.128|
 5 | 1/2 INCH HINGE |   |   |   |   | 0.01 | 2 |   | 0.02 |   | 32 | 0.64|
+6|Nylon rod|0.15| | 0.06| |0.000500|1||0.0005| |148|  0.74|
 RECYCLED   MATERIAL
-6 | L CLMAP |   |   |   |   | 0.007 | 10 |   | 0.07 |   | 8.9 | 0.623|
-7 | SCREW | 0.025 | 0.004 |   |   | 0.005 | 20 |   | 0.01 |   | 8.9 | 0.089|
+7| L CLMAP |   |   |   |   | 0.007 | 10 |   | 0.07 |   | 8.9 | 0.623|
+8| SCREW | 0.025 | 0.004 |   |   | 0.005 | 20 |   | 0.01 |   | 8.9 | 0.089|
   |   | 0.015 | 0.004 |   |   | 0.001 | 4 |   | 0.004 |   | 8.9 | 0.0356|
-8 | 1/2 INCH HINGE |   |   |   |   | 0.01 | 2 |   | 0.02 |   | 8.9 | 0.178|
+9 | 1/2 INCH HINGE |   |   |   |   | 0.01 | 2 |   | 0.02 |   | 8.9 | 0.178|
 
 
 
