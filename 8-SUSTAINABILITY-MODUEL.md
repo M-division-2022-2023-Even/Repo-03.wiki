@@ -78,6 +78,14 @@ RECYCLED   MATERIAL
 9 | 1/2 INCH HINGE |   |   |   |   | 0.01 | 2 |   | 0.02 |   | 8.9 | 0.178|
 
 
+### Alternatives
+
+1.Instead of using Acrylic sheet we can use Fibre glass which has Unit embodied energy of 28MJ/kg while acrylic sheet has unit embodied energy of 117.
+
+2.Instead of Foam sheet we can use natural fibre panel having unit embodied energy 55 MJ/kg while foam sheet has Unit embodied energy of 85.
+
+
+
 
 </body>
 
