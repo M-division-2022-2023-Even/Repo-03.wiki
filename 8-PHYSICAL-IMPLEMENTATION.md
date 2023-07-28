@@ -1,6 +1,7 @@
 # SPRINT 1
 ## OUTER BODY 
-![Screenshot (9)](https://github.com/M-division-2022-2023-Even/Repo-03/assets/130461445/ddfa0e7a-25e3-4f8d-8d54-ec7f59c58368)
+![image](https://github.com/M-division-2022-2023-Even/Repo-03/assets/130461445/500f23c0-d9fc-4bf2-b31f-70283f8a9b4e)
+
 
 # SPRINT 2
 ## CIRCUIT  CONNECTION
